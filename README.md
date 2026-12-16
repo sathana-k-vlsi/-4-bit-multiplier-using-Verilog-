@@ -1,6 +1,6 @@
 # 4-bit-multiplier-using-Verilog
-## Reg No: 212226370004
-## Name: SANTHOSH P
+## Reg No: 212226370005
+## Name: SATHANA K
 ## EXPT. NO. :5 DESIGN A 4-BIT MULTIPLIER USING VERILOG
 ## Aim:
 To design, implement, and simulate a 4-bit multiplier using Verilog HDL
